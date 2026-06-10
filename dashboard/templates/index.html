@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Waste Bin Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🗑️ Smart Waste Bin Level Detection</h1>
+    <div class="status-panel">
+      <div class="gauge-container">
+        <h2>Fill Level</h2>
+        <div id="gauge"></div>
+      </div>
+      <div class="info-box">
+        <h2>Current Status</h2>
+        <div id="status-text">Empty</div>
+        <div id="alert-badge" class="badge-ok">No Alert</div>
+        <div id="distance-info">Distance: -- cm</div>
+      </div>
+    </div>
+    <div class="chart-container">
+      <h2>Fill History (Last 50 Readings)</h2>
+      <div id="history-chart"></div>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
